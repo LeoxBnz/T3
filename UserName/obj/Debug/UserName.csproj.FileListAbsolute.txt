@@ -1,0 +1,7 @@
+C:\Users\Leonardo\Documents\AProyects - VS\AProyectos-UPN\UserName\UserName\bin\Debug\UserName.exe.config
+C:\Users\Leonardo\Documents\AProyects - VS\AProyectos-UPN\UserName\UserName\bin\Debug\UserName.exe
+C:\Users\Leonardo\Documents\AProyects - VS\AProyectos-UPN\UserName\UserName\bin\Debug\UserName.pdb
+C:\Users\Leonardo\Documents\AProyects - VS\AProyectos-UPN\UserName\UserName\obj\Debug\UserName.csproj.AssemblyReference.cache
+C:\Users\Leonardo\Documents\AProyects - VS\AProyectos-UPN\UserName\UserName\obj\Debug\UserName.csproj.CoreCompileInputs.cache
+C:\Users\Leonardo\Documents\AProyects - VS\AProyectos-UPN\UserName\UserName\obj\Debug\UserName.exe
+C:\Users\Leonardo\Documents\AProyects - VS\AProyectos-UPN\UserName\UserName\obj\Debug\UserName.pdb

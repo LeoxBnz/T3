@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Leonardo\\Documents\\AProyects - VS\\AProyectos-UPN\\EJERCICIO_T3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{562C2B14-9F09-46B0-BA2D-6E8712CE2E1E}|EJERCICIO_T3\\EJERCICIO_T3.csproj|C:\\Users\\Leonardo\\Documents\\AProyects - VS\\AProyectos-UPN\\EJERCICIO_T3\\ejercicio_t3\\libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{562C2B14-9F09-46B0-BA2D-6E8712CE2E1E}|EJERCICIO_T3\\EJERCICIO_T3.csproj|solutionrelative:ejercicio_t3\\libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{562C2B14-9F09-46B0-BA2D-6E8712CE2E1E}|EJERCICIO_T3\\EJERCICIO_T3.csproj|c:\\users\\leonardo\\documents\\aproyects - vs\\aproyectos-upn\\ejercicio_t3\\ejercicio_t3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{562C2B14-9F09-46B0-BA2D-6E8712CE2E1E}|EJERCICIO_T3\\EJERCICIO_T3.csproj|solutionrelative:ejercicio_t3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Libreria.cs",
+              "DocumentMoniker": "C:\\Users\\Leonardo\\Documents\\AProyects - VS\\AProyectos-UPN\\EJERCICIO_T3\\EJERCICIO_T3\\Libreria.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_T3\\Libreria.cs",
+              "ToolTip": "C:\\Users\\Leonardo\\Documents\\AProyects - VS\\AProyectos-UPN\\EJERCICIO_T3\\EJERCICIO_T3\\Libreria.cs",
+              "RelativeToolTip": "EJERCICIO_T3\\Libreria.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAIwJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T23:48:57.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Leonardo\\Documents\\AProyects - VS\\AProyectos-UPN\\EJERCICIO_T3\\EJERCICIO_T3\\Program.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_T3\\Program.cs",
+              "ToolTip": "C:\\Users\\Leonardo\\Documents\\AProyects - VS\\AProyectos-UPN\\EJERCICIO_T3\\EJERCICIO_T3\\Program.cs",
+              "RelativeToolTip": "EJERCICIO_T3\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T23:34:50.716Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
